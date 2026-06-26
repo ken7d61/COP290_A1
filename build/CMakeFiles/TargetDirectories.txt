@@ -1,0 +1,5 @@
+/Users/keshav/Documents/VS Code/micro-vector-editor/build/CMakeFiles/MicroVectorEditor.dir
+/Users/keshav/Documents/VS Code/micro-vector-editor/build/CMakeFiles/edit_cache.dir
+/Users/keshav/Documents/VS Code/micro-vector-editor/build/CMakeFiles/rebuild_cache.dir
+/Users/keshav/Documents/VS Code/micro-vector-editor/build/CMakeFiles/MicroVectorEditor_autogen_timestamp_deps.dir
+/Users/keshav/Documents/VS Code/micro-vector-editor/build/CMakeFiles/MicroVectorEditor_autogen.dir

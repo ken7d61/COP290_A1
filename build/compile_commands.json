@@ -1,0 +1,140 @@
+[
+{
+  "directory": "/Users/keshav/Documents/VS Code/micro-vector-editor/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/Users/keshav/Documents/VS Code/micro-vector-editor/build/MicroVectorEditor_autogen/include\" -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/lib/QtCore.framework/Headers -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/MicroVectorEditor.dir/MicroVectorEditor_autogen/mocs_compilation.cpp.o -c \"/Users/keshav/Documents/VS Code/micro-vector-editor/build/MicroVectorEditor_autogen/mocs_compilation.cpp\"",
+  "file": "/Users/keshav/Documents/VS Code/micro-vector-editor/build/MicroVectorEditor_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/MicroVectorEditor.dir/MicroVectorEditor_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/Users/keshav/Documents/VS Code/micro-vector-editor/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/Users/keshav/Documents/VS Code/micro-vector-editor/build/MicroVectorEditor_autogen/include\" -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/lib/QtCore.framework/Headers -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/MicroVectorEditor.dir/Canvas_Clipboard.cpp.o -c \"/Users/keshav/Documents/VS Code/micro-vector-editor/Canvas_Clipboard.cpp\"",
+  "file": "/Users/keshav/Documents/VS Code/micro-vector-editor/Canvas_Clipboard.cpp",
+  "output": "CMakeFiles/MicroVectorEditor.dir/Canvas_Clipboard.cpp.o"
+},
+{
+  "directory": "/Users/keshav/Documents/VS Code/micro-vector-editor/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/Users/keshav/Documents/VS Code/micro-vector-editor/build/MicroVectorEditor_autogen/include\" -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/lib/QtCore.framework/Headers -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/MicroVectorEditor.dir/Canvas_Color.cpp.o -c \"/Users/keshav/Documents/VS Code/micro-vector-editor/Canvas_Color.cpp\"",
+  "file": "/Users/keshav/Documents/VS Code/micro-vector-editor/Canvas_Color.cpp",
+  "output": "CMakeFiles/MicroVectorEditor.dir/Canvas_Color.cpp.o"
+},
+{
+  "directory": "/Users/keshav/Documents/VS Code/micro-vector-editor/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/Users/keshav/Documents/VS Code/micro-vector-editor/build/MicroVectorEditor_autogen/include\" -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/lib/QtCore.framework/Headers -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/MicroVectorEditor.dir/Canvas_Misc.cpp.o -c \"/Users/keshav/Documents/VS Code/micro-vector-editor/Canvas_Misc.cpp\"",
+  "file": "/Users/keshav/Documents/VS Code/micro-vector-editor/Canvas_Misc.cpp",
+  "output": "CMakeFiles/MicroVectorEditor.dir/Canvas_Misc.cpp.o"
+},
+{
+  "directory": "/Users/keshav/Documents/VS Code/micro-vector-editor/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/Users/keshav/Documents/VS Code/micro-vector-editor/build/MicroVectorEditor_autogen/include\" -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/lib/QtCore.framework/Headers -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/MicroVectorEditor.dir/Canvas_MouseMove.cpp.o -c \"/Users/keshav/Documents/VS Code/micro-vector-editor/Canvas_MouseMove.cpp\"",
+  "file": "/Users/keshav/Documents/VS Code/micro-vector-editor/Canvas_MouseMove.cpp",
+  "output": "CMakeFiles/MicroVectorEditor.dir/Canvas_MouseMove.cpp.o"
+},
+{
+  "directory": "/Users/keshav/Documents/VS Code/micro-vector-editor/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/Users/keshav/Documents/VS Code/micro-vector-editor/build/MicroVectorEditor_autogen/include\" -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/lib/QtCore.framework/Headers -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/MicroVectorEditor.dir/Canvas_MouseMove_Resize_1.cpp.o -c \"/Users/keshav/Documents/VS Code/micro-vector-editor/Canvas_MouseMove_Resize_1.cpp\"",
+  "file": "/Users/keshav/Documents/VS Code/micro-vector-editor/Canvas_MouseMove_Resize_1.cpp",
+  "output": "CMakeFiles/MicroVectorEditor.dir/Canvas_MouseMove_Resize_1.cpp.o"
+},
+{
+  "directory": "/Users/keshav/Documents/VS Code/micro-vector-editor/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/Users/keshav/Documents/VS Code/micro-vector-editor/build/MicroVectorEditor_autogen/include\" -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/lib/QtCore.framework/Headers -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/MicroVectorEditor.dir/Canvas_MouseMove_Resize_2.cpp.o -c \"/Users/keshav/Documents/VS Code/micro-vector-editor/Canvas_MouseMove_Resize_2.cpp\"",
+  "file": "/Users/keshav/Documents/VS Code/micro-vector-editor/Canvas_MouseMove_Resize_2.cpp",
+  "output": "CMakeFiles/MicroVectorEditor.dir/Canvas_MouseMove_Resize_2.cpp.o"
+},
+{
+  "directory": "/Users/keshav/Documents/VS Code/micro-vector-editor/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/Users/keshav/Documents/VS Code/micro-vector-editor/build/MicroVectorEditor_autogen/include\" -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/lib/QtCore.framework/Headers -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/MicroVectorEditor.dir/Canvas_MousePress.cpp.o -c \"/Users/keshav/Documents/VS Code/micro-vector-editor/Canvas_MousePress.cpp\"",
+  "file": "/Users/keshav/Documents/VS Code/micro-vector-editor/Canvas_MousePress.cpp",
+  "output": "CMakeFiles/MicroVectorEditor.dir/Canvas_MousePress.cpp.o"
+},
+{
+  "directory": "/Users/keshav/Documents/VS Code/micro-vector-editor/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/Users/keshav/Documents/VS Code/micro-vector-editor/build/MicroVectorEditor_autogen/include\" -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/lib/QtCore.framework/Headers -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/MicroVectorEditor.dir/Canvas_MousePress_Resize.cpp.o -c \"/Users/keshav/Documents/VS Code/micro-vector-editor/Canvas_MousePress_Resize.cpp\"",
+  "file": "/Users/keshav/Documents/VS Code/micro-vector-editor/Canvas_MousePress_Resize.cpp",
+  "output": "CMakeFiles/MicroVectorEditor.dir/Canvas_MousePress_Resize.cpp.o"
+},
+{
+  "directory": "/Users/keshav/Documents/VS Code/micro-vector-editor/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/Users/keshav/Documents/VS Code/micro-vector-editor/build/MicroVectorEditor_autogen/include\" -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/lib/QtCore.framework/Headers -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/MicroVectorEditor.dir/Circle.cpp.o -c \"/Users/keshav/Documents/VS Code/micro-vector-editor/Circle.cpp\"",
+  "file": "/Users/keshav/Documents/VS Code/micro-vector-editor/Circle.cpp",
+  "output": "CMakeFiles/MicroVectorEditor.dir/Circle.cpp.o"
+},
+{
+  "directory": "/Users/keshav/Documents/VS Code/micro-vector-editor/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/Users/keshav/Documents/VS Code/micro-vector-editor/build/MicroVectorEditor_autogen/include\" -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/lib/QtCore.framework/Headers -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/MicroVectorEditor.dir/Freehand.cpp.o -c \"/Users/keshav/Documents/VS Code/micro-vector-editor/Freehand.cpp\"",
+  "file": "/Users/keshav/Documents/VS Code/micro-vector-editor/Freehand.cpp",
+  "output": "CMakeFiles/MicroVectorEditor.dir/Freehand.cpp.o"
+},
+{
+  "directory": "/Users/keshav/Documents/VS Code/micro-vector-editor/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/Users/keshav/Documents/VS Code/micro-vector-editor/build/MicroVectorEditor_autogen/include\" -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/lib/QtCore.framework/Headers -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/MicroVectorEditor.dir/Hexagon.cpp.o -c \"/Users/keshav/Documents/VS Code/micro-vector-editor/Hexagon.cpp\"",
+  "file": "/Users/keshav/Documents/VS Code/micro-vector-editor/Hexagon.cpp",
+  "output": "CMakeFiles/MicroVectorEditor.dir/Hexagon.cpp.o"
+},
+{
+  "directory": "/Users/keshav/Documents/VS Code/micro-vector-editor/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/Users/keshav/Documents/VS Code/micro-vector-editor/build/MicroVectorEditor_autogen/include\" -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/lib/QtCore.framework/Headers -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/MicroVectorEditor.dir/Line.cpp.o -c \"/Users/keshav/Documents/VS Code/micro-vector-editor/Line.cpp\"",
+  "file": "/Users/keshav/Documents/VS Code/micro-vector-editor/Line.cpp",
+  "output": "CMakeFiles/MicroVectorEditor.dir/Line.cpp.o"
+},
+{
+  "directory": "/Users/keshav/Documents/VS Code/micro-vector-editor/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/Users/keshav/Documents/VS Code/micro-vector-editor/build/MicroVectorEditor_autogen/include\" -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/lib/QtCore.framework/Headers -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/MicroVectorEditor.dir/MainWindow.cpp.o -c \"/Users/keshav/Documents/VS Code/micro-vector-editor/MainWindow.cpp\"",
+  "file": "/Users/keshav/Documents/VS Code/micro-vector-editor/MainWindow.cpp",
+  "output": "CMakeFiles/MicroVectorEditor.dir/MainWindow.cpp.o"
+},
+{
+  "directory": "/Users/keshav/Documents/VS Code/micro-vector-editor/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/Users/keshav/Documents/VS Code/micro-vector-editor/build/MicroVectorEditor_autogen/include\" -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/lib/QtCore.framework/Headers -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/MicroVectorEditor.dir/MainWindow_Actions.cpp.o -c \"/Users/keshav/Documents/VS Code/micro-vector-editor/MainWindow_Actions.cpp\"",
+  "file": "/Users/keshav/Documents/VS Code/micro-vector-editor/MainWindow_Actions.cpp",
+  "output": "CMakeFiles/MicroVectorEditor.dir/MainWindow_Actions.cpp.o"
+},
+{
+  "directory": "/Users/keshav/Documents/VS Code/micro-vector-editor/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/Users/keshav/Documents/VS Code/micro-vector-editor/build/MicroVectorEditor_autogen/include\" -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/lib/QtCore.framework/Headers -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/MicroVectorEditor.dir/MainWindow_Tools.cpp.o -c \"/Users/keshav/Documents/VS Code/micro-vector-editor/MainWindow_Tools.cpp\"",
+  "file": "/Users/keshav/Documents/VS Code/micro-vector-editor/MainWindow_Tools.cpp",
+  "output": "CMakeFiles/MicroVectorEditor.dir/MainWindow_Tools.cpp.o"
+},
+{
+  "directory": "/Users/keshav/Documents/VS Code/micro-vector-editor/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/Users/keshav/Documents/VS Code/micro-vector-editor/build/MicroVectorEditor_autogen/include\" -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/lib/QtCore.framework/Headers -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/MicroVectorEditor.dir/Parser.cpp.o -c \"/Users/keshav/Documents/VS Code/micro-vector-editor/Parser.cpp\"",
+  "file": "/Users/keshav/Documents/VS Code/micro-vector-editor/Parser.cpp",
+  "output": "CMakeFiles/MicroVectorEditor.dir/Parser.cpp.o"
+},
+{
+  "directory": "/Users/keshav/Documents/VS Code/micro-vector-editor/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/Users/keshav/Documents/VS Code/micro-vector-editor/build/MicroVectorEditor_autogen/include\" -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/lib/QtCore.framework/Headers -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/MicroVectorEditor.dir/Parser_Paths.cpp.o -c \"/Users/keshav/Documents/VS Code/micro-vector-editor/Parser_Paths.cpp\"",
+  "file": "/Users/keshav/Documents/VS Code/micro-vector-editor/Parser_Paths.cpp",
+  "output": "CMakeFiles/MicroVectorEditor.dir/Parser_Paths.cpp.o"
+},
+{
+  "directory": "/Users/keshav/Documents/VS Code/micro-vector-editor/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/Users/keshav/Documents/VS Code/micro-vector-editor/build/MicroVectorEditor_autogen/include\" -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/lib/QtCore.framework/Headers -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/MicroVectorEditor.dir/Parser_Shapes.cpp.o -c \"/Users/keshav/Documents/VS Code/micro-vector-editor/Parser_Shapes.cpp\"",
+  "file": "/Users/keshav/Documents/VS Code/micro-vector-editor/Parser_Shapes.cpp",
+  "output": "CMakeFiles/MicroVectorEditor.dir/Parser_Shapes.cpp.o"
+},
+{
+  "directory": "/Users/keshav/Documents/VS Code/micro-vector-editor/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/Users/keshav/Documents/VS Code/micro-vector-editor/build/MicroVectorEditor_autogen/include\" -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/lib/QtCore.framework/Headers -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/MicroVectorEditor.dir/Rectangle.cpp.o -c \"/Users/keshav/Documents/VS Code/micro-vector-editor/Rectangle.cpp\"",
+  "file": "/Users/keshav/Documents/VS Code/micro-vector-editor/Rectangle.cpp",
+  "output": "CMakeFiles/MicroVectorEditor.dir/Rectangle.cpp.o"
+},
+{
+  "directory": "/Users/keshav/Documents/VS Code/micro-vector-editor/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/Users/keshav/Documents/VS Code/micro-vector-editor/build/MicroVectorEditor_autogen/include\" -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/lib/QtCore.framework/Headers -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/MicroVectorEditor.dir/RoundedRect.cpp.o -c \"/Users/keshav/Documents/VS Code/micro-vector-editor/RoundedRect.cpp\"",
+  "file": "/Users/keshav/Documents/VS Code/micro-vector-editor/RoundedRect.cpp",
+  "output": "CMakeFiles/MicroVectorEditor.dir/RoundedRect.cpp.o"
+},
+{
+  "directory": "/Users/keshav/Documents/VS Code/micro-vector-editor/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/Users/keshav/Documents/VS Code/micro-vector-editor/build/MicroVectorEditor_autogen/include\" -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/lib/QtCore.framework/Headers -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/MicroVectorEditor.dir/TextObj.cpp.o -c \"/Users/keshav/Documents/VS Code/micro-vector-editor/TextObj.cpp\"",
+  "file": "/Users/keshav/Documents/VS Code/micro-vector-editor/TextObj.cpp",
+  "output": "CMakeFiles/MicroVectorEditor.dir/TextObj.cpp.o"
+},
+{
+  "directory": "/Users/keshav/Documents/VS Code/micro-vector-editor/build",
+  "command": "/usr/bin/clang++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -I\"/Users/keshav/Documents/VS Code/micro-vector-editor/build/MicroVectorEditor_autogen/include\" -isystem /opt/homebrew/lib/QtWidgets.framework/Headers -iframework /opt/homebrew/lib -isystem /opt/homebrew/lib/QtCore.framework/Headers -isystem /opt/homebrew/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/include -isystem /opt/homebrew/lib/QtGui.framework/Headers -g -std=gnu++17 -arch arm64 -o CMakeFiles/MicroVectorEditor.dir/main.cpp.o -c \"/Users/keshav/Documents/VS Code/micro-vector-editor/main.cpp\"",
+  "file": "/Users/keshav/Documents/VS Code/micro-vector-editor/main.cpp",
+  "output": "CMakeFiles/MicroVectorEditor.dir/main.cpp.o"
+}
+]
